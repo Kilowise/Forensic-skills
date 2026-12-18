@@ -41,6 +41,30 @@ See a full [sample report](examples/sample-report-fictional-nemesiis.md) (fictio
 
 **Get it:** [Buy on Polar](https://buy.polar.sh/polar_cl_J8RvTsaOXOXrwdHFjjBgfLHJrr0CIFO6ea5OO262Oyt)
 
+### Microsoft Exchange OWA – 2026 (MS-EXCH-OWA-2026)
+
+Covers the two exploited Outlook on the web zero-days in on-premises Exchange:
+
+| CVE | Name | Impact |
+|---|---|---|
+| CVE-2026-145693 | – | OWA cross-site scripting from a crafted email: read and send mail as the user (actively exploited, no fix as of 2026-12-18) |
+| CVE-2026-42897 | OWAReaper campaign | OWA cross-site scripting used for persistent mailbox access and mail theft (actively exploited) |
+
+What you get:
+
+- **Compromise assessment skill.** Two read-only PowerShell collectors: one for the
+  Exchange servers (build and mitigation history, IE-mode users, OWA/EWS log hunts,
+  lure emails, the "Default = Owner" folder backdoor, rules, forwarding, delegates,
+  add-ins, audit logs, itemised sent and forwarded mail) and one for users' browsers
+  (implant storage, poisoned offline cache, C2 traffic). Verdict per CVE and per mailbox.
+- **Containment skill.** Mitigation, C2 blocking, mailbox and browser clean-up,
+  credential and token rotation, patching and a read-only verification script, all
+  logged in UTC.
+- **Defender XDR / Sentinel hunts**, plus the shared **report writer** (items accessed
+  and exfiltration likelihood per mailbox) and **evidence-handling** skills.
+
+**Get it:** [Buy on Polar](https://buy.polar.sh/polar_cl_VNbeqZtWA6z9ruf8BSWjUm5kVMOKCpuNr5LWp3tdUcM)
+
 ## Install
 
 Every skill is a folder with a `SKILL.md` (Agent Skills format), so the same files work
