@@ -39,7 +39,7 @@ What you get:
 
 See a full [sample report](examples/sample-report-fictional-nemesiis.md) (fictional case).
 
-**Get it:** [Polar checkout link – coming soon]
+**Get it:** [Buy on Polar](https://buy.polar.sh/polar_cl_J8RvTsaOXOXrwdHFjjBgfLHJrr0CIFO6ea5OO262Oyt)
 
 ## Install
 
